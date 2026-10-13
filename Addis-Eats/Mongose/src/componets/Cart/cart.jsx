@@ -1,4 +1,5 @@
 import useCartStore from "../../store/cartStore";
+import cart from "./cart"
 function Cart (){
     const {
     cart,

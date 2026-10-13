@@ -1,22 +1,38 @@
-import "./Hero.css"
-function Hero(){
-    return(
-        <section className="hero">
-            <div className="hero-content">
-             <h1>Authentic Ethiopan Taste Delivered To you
-                </h1>
-                <p>
-                    Experiense Traditional Ethiopan Dishes made With fresh ingredients and authentic flavors.
-                </p>
-                <button>Explore menu</button>
-            </div>
-            <div className="hero-img">
-                <img src=""
-                 alt="Ethiopan Food"/>
-                 
-                
-            </div>
-        </section>
-    )
+import "./Hero.css";
+
+function Hero() {
+  return (
+    <section className="hero">
+
+      <div className="hero-content">
+
+        <h1>
+          Authentic Ethiopian Taste Delivered To You
+        </h1>
+
+        <p>
+          Experience traditional Ethiopian dishes made with fresh
+          ingredients and authentic flavors.
+        </p>
+
+        <button>
+          Explore Menu
+        </button>
+
+      </div>
+
+
+      <div className="hero-img">
+
+        <img 
+          src="/images/Ethiopan.jpg"
+          alt="Ethiopian food"
+        />
+
+      </div>
+
+    </section>
+  );
 }
+
 export default Hero;

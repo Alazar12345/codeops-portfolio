@@ -21,7 +21,7 @@ function App() {
   const cart = useCartStore((state) => state.cart);
 
   return (
-    <>
+    <div className="page">
       <Header cartCount={cart.length} />
 
       <Suspense fallback={<Loading />}>
@@ -37,7 +37,7 @@ function App() {
           <Route path="/checkout" element={<Checkout />} />
         </Routes>
       </Suspense>
-    </>
+    </div>
   );
 }
 

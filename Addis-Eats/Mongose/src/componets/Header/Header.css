@@ -1,0 +1,135 @@
+.header {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:20px 0;
+
+}
+
+
+/* Restaurant logo */
+
+.logo h1 {
+
+  color:var(--primary);
+
+  font-size:40px;
+
+  margin:0;
+
+}
+
+
+.logo p {
+
+  color:var(--text);
+
+  font-size:14px;
+
+  margin-top:5px;
+
+}
+
+
+/* Navigation wrapper */
+
+.navbar {
+
+  display:flex;
+
+  gap:15px;
+
+  align-items:center;
+
+}
+
+
+/* All navigation buttons */
+
+.nav-button {
+
+  padding:12px 25px;
+
+  border:none;
+
+  border-radius:25px;
+
+  background:transparent;
+
+  color:var(--text);
+
+  font-size:16px;
+
+  font-weight:500;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+
+/* Hover effect */
+
+.nav-button:hover {
+
+  color:var(--primary);
+
+  background:#e8f5ef;
+
+}
+
+
+/* Cart button */
+
+.cart-button {
+
+  background:var(--primary);
+
+  color:white;
+
+}
+
+
+.cart-button:hover {
+
+  background:var(--primary-dark);
+
+  color:white;
+
+}
+
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.header{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+
+.logo{
+
+text-align:center;
+
+}
+
+
+.navbar{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}
